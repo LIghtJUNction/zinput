@@ -58,7 +58,7 @@ version = "0.1.0"
 [[package]]
 name = "zplugin"
 version = "0.3.1"
-source = "git+https://github.com/LIghtJUNction/zplugin.git#a1a524ff9499415e83725904963c34919aba64db"
+source = "git+https://github.com/LIghtJUNction/zplugin.git#d05767d64eb55a769aa412147b04208f9042b035"
 dependencies = [
  "zplugin-macros",
  "zsys",
@@ -67,7 +67,7 @@ dependencies = [
 [[package]]
 name = "zplugin-macros"
 version = "0.3.1"
-source = "git+https://github.com/LIghtJUNction/zplugin.git#a1a524ff9499415e83725904963c34919aba64db"
+source = "git+https://github.com/LIghtJUNction/zplugin.git#d05767d64eb55a769aa412147b04208f9042b035"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -76,5 +76,5 @@ dependencies = [
 
 [[package]]
 name = "zsys"
-version = "0.1.1"
-source = "git+https://github.com/LIghtJUNction/zsys.git#44dbc7f57ad2ba3336b95dde51f4a24005ea8d68"
+version = "0.1.2"
+source = "git+https://github.com/LIghtJUNction/zsys.git#5ccf7dc1388ae0a63f06a41486a0105ef82d8667"
